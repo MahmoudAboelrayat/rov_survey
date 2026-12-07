@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# colcon / CMake build output (if ever built in-tree)
+build/
+install/
+log/
+
+# ROS bags
+*.db3
+*.mcap
+
+# editor / local settings
+.vscode/
+.idea/
+*.swp
+.claude/settings.local.json
